@@ -1,0 +1,16 @@
+{
+  "id": "daily_001",
+  "category": "daily",
+  "title": "Greeting a Colleague",
+  "level": "beginner",
+  "turns": [
+    {"role": "A", "en": "Good morning! How are you?", "ko": "좋은 아침이에요! 어떻게 지내세요?"},
+    {"role": "B", "en": "I'm doing great, thanks! And you?", "ko": "잘 지내요, 감사해요! 당신은요?"},
+    {"role": "A", "en": "Pretty good. Ready for the day!", "ko": "꽤 좋아요. 오늘 하루 준비됐어요!"},
+    {"role": "B", "en": "Me too. Do you have any plans today?", "ko": "저도요. 오늘 무슨 계획 있으세요?"},
+    {"role": "A", "en": "I have a meeting at ten.", "ko": "열 시에 회의가 있어요."},
+    {"role": "B", "en": "Good luck! See you at lunch?", "ko": "잘 되길 바라요! 점심때 봐요?"},
+    {"role": "A", "en": "Sure! Let's eat together.", "ko": "물론이죠! 같이 먹어요."},
+    {"role": "B", "en": "Sounds good. See you later!", "ko": "좋아요. 나중에 봐요!"}
+  ]
+}

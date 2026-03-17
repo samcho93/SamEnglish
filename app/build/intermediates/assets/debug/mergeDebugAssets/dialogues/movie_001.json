@@ -1,0 +1,16 @@
+{
+  "id": "movie_001",
+  "category": "movie",
+  "title": "Meeting Someone New",
+  "level": "beginner",
+  "turns": [
+    {"role": "A", "en": "Hi there! I don't think we've met before.", "ko": "안녕하세요! 우리 전에 만난 적 없는 것 같아요."},
+    {"role": "B", "en": "No, I'm new here. My name is Sam.", "ko": "네, 저 여기 새로 왔어요. 제 이름은 샘이에요."},
+    {"role": "A", "en": "Nice to meet you, Sam! I'm Alex.", "ko": "만나서 반가워요, 샘! 저는 알렉스예요."},
+    {"role": "B", "en": "Nice to meet you too! Where are you from?", "ko": "저도 만나서 반가워요! 어디서 오셨어요?"},
+    {"role": "A", "en": "I'm from New York. What about you?", "ko": "저는 뉴욕에서 왔어요. 당신은요?"},
+    {"role": "B", "en": "I'm from London. I just moved here last week.", "ko": "저는 런던에서 왔어요. 지난주에 이사 왔어요."},
+    {"role": "A", "en": "Welcome! I can show you around if you want.", "ko": "환영해요! 원하시면 주변을 구경시켜 드릴게요."},
+    {"role": "B", "en": "That would be wonderful! Thank you so much.", "ko": "그러면 정말 좋겠어요! 정말 감사해요."}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "movie_002",
+  "category": "movie",
+  "title": "Making a Promise",
+  "level": "beginner",
+  "turns": [
+    {"role": "A", "en": "You're leaving tomorrow?", "ko": "내일 떠나는 거야?"},
+    {"role": "B", "en": "Yes, but I'll come back soon.", "ko": "응, 하지만 곧 돌아올 거야."},
+    {"role": "A", "en": "Promise me you won't forget.", "ko": "잊지 않겠다고 약속해 줘."},
+    {"role": "B", "en": "I promise. I could never forget you.", "ko": "약속할게. 널 절대 잊을 수 없어."},
+    {"role": "A", "en": "I'll miss you every day.", "ko": "매일 보고 싶을 거야."},
+    {"role": "B", "en": "Me too. I'll call you every night.", "ko": "나도. 매일 밤 전화할게."},
+    {"role": "A", "en": "Take care of yourself, okay?", "ko": "몸 조심해, 알겠지?"},
+    {"role": "B", "en": "I will. See you soon. I promise.", "ko": "그럴게. 곧 보자. 약속해."}
+  ]
+}

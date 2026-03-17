@@ -1,0 +1,16 @@
+{
+  "id": "business_001",
+  "category": "business",
+  "title": "Self Introduction",
+  "level": "beginner",
+  "turns": [
+    {"role": "A", "en": "Hello, everyone. Let me introduce myself.", "ko": "안녕하세요, 여러분. 자기소개를 하겠습니다."},
+    {"role": "B", "en": "Please go ahead.", "ko": "네, 말씀하세요."},
+    {"role": "A", "en": "My name is Jina, and I'm from the marketing team.", "ko": "제 이름은 지나이고, 마케팅팀에서 왔습니다."},
+    {"role": "B", "en": "Nice to meet you, Jina. How long have you been here?", "ko": "만나서 반가워요, 지나. 여기서 얼마나 일하셨어요?"},
+    {"role": "A", "en": "I joined the company two years ago.", "ko": "2년 전에 입사했습니다."},
+    {"role": "B", "en": "That's great. What do you do in marketing?", "ko": "좋네요. 마케팅에서 어떤 일을 하세요?"},
+    {"role": "A", "en": "I handle social media and online ads.", "ko": "소셜 미디어와 온라인 광고를 담당하고 있어요."},
+    {"role": "B", "en": "Sounds interesting! I look forward to working with you.", "ko": "재미있겠네요! 함께 일하게 되어 기대됩니다."}
+  ]
+}

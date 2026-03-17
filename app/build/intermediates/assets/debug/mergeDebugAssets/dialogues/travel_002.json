@@ -1,0 +1,16 @@
+{
+  "id": "travel_002",
+  "category": "travel",
+  "title": "Checking into a Hotel",
+  "level": "beginner",
+  "turns": [
+    {"role": "A", "en": "Hi, I have a reservation under the name Kim.", "ko": "안녕하세요, 김이라는 이름으로 예약했습니다."},
+    {"role": "B", "en": "Welcome! Let me look that up. Yes, I found it.", "ko": "환영합니다! 확인해 볼게요. 네, 찾았습니다."},
+    {"role": "A", "en": "Is breakfast included?", "ko": "조식이 포함되어 있나요?"},
+    {"role": "B", "en": "Yes, breakfast is from seven to ten in the morning.", "ko": "네, 조식은 오전 7시부터 10시까지입니다."},
+    {"role": "A", "en": "What floor is my room on?", "ko": "제 방은 몇 층인가요?"},
+    {"role": "B", "en": "You're on the fifth floor, room 512.", "ko": "5층 512호실입니다."},
+    {"role": "A", "en": "Is there free Wi-Fi?", "ko": "무료 와이파이가 있나요?"},
+    {"role": "B", "en": "Yes, the password is on the card in your room. Enjoy your stay!", "ko": "네, 비밀번호는 방에 있는 카드에 적혀 있습니다. 즐거운 시간 보내세요!"}
+  ]
+}

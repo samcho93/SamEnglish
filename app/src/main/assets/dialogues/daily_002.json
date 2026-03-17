@@ -1,0 +1,16 @@
+{
+  "id": "daily_002",
+  "category": "daily",
+  "title": "Ordering Coffee",
+  "level": "beginner",
+  "turns": [
+    {"role": "A", "en": "Hi! Can I get a coffee, please?", "ko": "안녕하세요! 커피 하나 주세요."},
+    {"role": "B", "en": "Sure! What size would you like?", "ko": "네! 어떤 사이즈로 드릴까요?"},
+    {"role": "A", "en": "A medium, please.", "ko": "미디엄으로 주세요."},
+    {"role": "B", "en": "Hot or iced?", "ko": "뜨거운 걸로 드릴까요, 아이스로 드릴까요?"},
+    {"role": "A", "en": "Iced, please. With milk.", "ko": "아이스로 주세요. 우유도 넣어 주세요."},
+    {"role": "B", "en": "Would you like sugar too?", "ko": "설탕도 넣어 드릴까요?"},
+    {"role": "A", "en": "No sugar, thank you.", "ko": "설탕은 빼 주세요, 감사해요."},
+    {"role": "B", "en": "That will be four dollars. Here you go!", "ko": "4달러입니다. 여기 있습니다!"}
+  ]
+}

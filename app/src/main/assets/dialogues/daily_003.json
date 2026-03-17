@@ -1,0 +1,16 @@
+{
+  "id": "daily_003",
+  "category": "daily",
+  "title": "At the Grocery Store",
+  "level": "beginner",
+  "turns": [
+    {"role": "A", "en": "Excuse me, where can I find the milk?", "ko": "실례합니다, 우유는 어디에 있나요?"},
+    {"role": "B", "en": "It's in aisle three, on the right.", "ko": "3번 통로 오른쪽에 있어요."},
+    {"role": "A", "en": "Thank you! Do you have fresh bread too?", "ko": "감사합니다! 신선한 빵도 있나요?"},
+    {"role": "B", "en": "Yes, the bakery section is in the back.", "ko": "네, 제과 코너는 뒤쪽에 있어요."},
+    {"role": "A", "en": "Great. How much is this apple?", "ko": "좋아요. 이 사과는 얼마인가요?"},
+    {"role": "B", "en": "It's one dollar each.", "ko": "하나에 1달러예요."},
+    {"role": "A", "en": "I'll take five, please.", "ko": "다섯 개 주세요."},
+    {"role": "B", "en": "Anything else? The total is eight dollars.", "ko": "또 필요한 거 있으세요? 총 8달러입니다."}
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "travel_001",
+  "category": "travel",
+  "title": "At the Airport",
+  "level": "beginner",
+  "turns": [
+    {"role": "A", "en": "Hello, I'd like to check in for my flight.", "ko": "안녕하세요, 비행기 체크인 하고 싶습니다."},
+    {"role": "B", "en": "Sure. May I see your passport, please?", "ko": "네. 여권 좀 보여 주시겠어요?"},
+    {"role": "A", "en": "Here you go.", "ko": "여기 있습니다."},
+    {"role": "B", "en": "Would you like a window or aisle seat?", "ko": "창가 좌석과 통로 좌석 중 어디가 좋으세요?"},
+    {"role": "A", "en": "A window seat, please.", "ko": "창가 좌석으로 주세요."},
+    {"role": "B", "en": "Do you have any bags to check?", "ko": "부칠 짐이 있으세요?"},
+    {"role": "A", "en": "Yes, I have one suitcase.", "ko": "네, 캐리어 하나 있습니다."},
+    {"role": "B", "en": "Your gate is B7. Boarding starts at two thirty.", "ko": "탑승구는 B7입니다. 탑승은 2시 30분에 시작합니다."}
+  ]
+}

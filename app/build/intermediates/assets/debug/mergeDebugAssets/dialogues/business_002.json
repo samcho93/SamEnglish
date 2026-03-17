@@ -1,0 +1,16 @@
+{
+  "id": "business_002",
+  "category": "business",
+  "title": "Scheduling a Meeting",
+  "level": "beginner",
+  "turns": [
+    {"role": "A", "en": "Hi, do you have time for a meeting this week?", "ko": "안녕하세요, 이번 주에 회의할 시간 있으세요?"},
+    {"role": "B", "en": "Let me check my schedule. How about Wednesday?", "ko": "일정 확인해 볼게요. 수요일은 어떠세요?"},
+    {"role": "A", "en": "Wednesday works for me. What time?", "ko": "수요일 괜찮아요. 몇 시가 좋을까요?"},
+    {"role": "B", "en": "How about two o'clock in the afternoon?", "ko": "오후 2시는 어떨까요?"},
+    {"role": "A", "en": "That sounds perfect. Where should we meet?", "ko": "딱 좋아요. 어디서 만날까요?"},
+    {"role": "B", "en": "Let's use the small meeting room on the third floor.", "ko": "3층 소회의실에서 하죠."},
+    {"role": "A", "en": "Great. I'll send a calendar invite.", "ko": "좋아요. 캘린더 초대를 보낼게요."},
+    {"role": "B", "en": "Thanks! See you on Wednesday.", "ko": "감사합니다! 수요일에 봐요."}
+  ]
+}
